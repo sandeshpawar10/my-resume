@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandesh Pawar — Bio-data</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Sidebar">
+      <div>
+        <div class="identity">
+          <span class="monogram" aria-hidden="true">SP</span>
+          <div>
+            <p class="identity-name">Sandesh Pawar</p>
+            <p class="identity-role">B.E. Computer Science · BIT Bangalore</p>
+          </div>
+        </div>
+
+        <nav class="rail-nav" aria-label="Primary navigation">
+          <span class="rail-label">Directory</span>
+          <a href="index.html" class="rail-link"><span>Resume</span><span class="rail-index">01</span></a>
+          <a href="projects.html" class="rail-link"><span>Projects</span><span class="rail-index">02</span></a>
+          <a href="biodata.html" class="rail-link is-active"><span>Bio-data</span><span class="rail-index">03</span></a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-contacts">
+          <button type="button" class="contact-row copy-btn" data-copy="sandeshpawar2232@gmail.com">
+            <span>sandeshpawar2232@gmail.com</span>
+            <span class="contact-hint">copy</span>
+          </button>
+          <button type="button" class="contact-row copy-btn" data-copy="9850322232">
+            <span>9850322232</span>
+            <span class="contact-hint">copy</span>
+          </button>
+          <a href="https://github.com/sandeshpawar10" target="_blank" rel="noopener noreferrer" class="contact-row">
+            <span>github.com/sandeshpawar10</span>
+            <span class="contact-hint">&#8599;</span>
+          </a>
+          <a href="https://www.linkedin.com/in/sandesh-pawar-85669832b/" target="_blank" rel="noopener noreferrer" class="contact-row">
+            <span>LinkedIn Profile</span>
+            <span class="contact-hint">&#8599;</span>
+          </a>
+        </div>
+
+        <div class="sidebar-tools">
+          <button type="button" class="tool-btn" id="themeBtn" aria-label="Toggle color theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span id="themeLabel">Dark</span>
+          </button>
+          <button type="button" class="tool-btn" id="printBtn" aria-label="Print current page">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            <span>Print</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <section id="view-biodata" class="view-panel is-active" aria-labelledby="biodata-title">
+        <div class="biodata-hero">
+          <div class="biodata-hero-copy">
+            <p class="page-kicker">03 / BIO-DATA</p>
+            <h1 class="page-heading" id="biodata-title">Bio-data</h1>
+            <p class="page-intro">
+              Personal particulars, academic qualification record, and formal declaration for
+              Sandesh Pawar.
+            </p>
+          </div>
+          <figure class="biodata-avatar-wrap">
+            <img src="img/photo.jpg" alt="Portrait of Sandesh Pawar" class="biodata-avatar" />
+          </figure>
+        </div>
+
+        <!-- <div class="note-banner" role="note">
+          Replace the dashed placeholder fields (e.g. <span class="placeholder-chip">[DD Month YYYY]</span>) in <code>biodata.html</code> with your personal details before hosting.
+        </div> -->
+
+        <!-- Personal Particulars -->
+        <div class="block">
+          <div class="block-head">
+            <h2 class="block-title">Personal Particulars</h2>
+            <span class="block-meta">Structured Record</span>
+          </div>
+
+          <dl class="bio-grid">
+            <div class="bio-field">
+              <dt>Full Name</dt>
+              <dd>Sandesh Pawar</dd>
+            </div>
+            <div class="bio-field">
+              <dt>Date of Birth</dt>
+              <dd><span class="placeholder-chip">10 May 2005</span></dd>
+            </div>
+            <div class="bio-field">
+              <dt>Father's Name</dt>
+              <dd><span class="placeholder-chip">Mansing Pawar</span></dd>
+            </div>
+            <div class="bio-field">
+              <dt>Gender</dt>
+              <dd><span class="placeholder-chip">Male</span></dd>
+            </div>
+            <div class="bio-field">
+              <dt>Nationality</dt>
+              <dd><span class="placeholder-chip">Indian</span></dd>
+            </div>
+            <div class="bio-field">
+              <dt>Languages Known</dt>
+              <dd><span class="placeholder-chip">Marathi, English, Hindi</span></dd>
+            </div>
+            <div class="bio-field">
+              <dt>Phone</dt>
+              <dd><button type="button" class="copy-btn" data-copy="9850322232" style="text-decoration:underline;text-underline-offset:3px;">9850322232</button></dd>
+            </div>
+            <div class="bio-field">
+              <dt>Email</dt>
+              <dd><button type="button" class="copy-btn" data-copy="sandeshpawar2232@gmail.com" style="text-decoration:underline;text-underline-offset:3px;">sandeshpawar2232@gmail.com</button></dd>
+            </div>
+            <div class="bio-field">
+              <dt>Current Location</dt>
+              <dd>Bengaluru, Karnataka, India</dd>
+            </div>
+            <div class="bio-field">
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/sandeshpawar10" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;text-underline-offset:3px;">github.com/sandeshpawar10</a></dd>
+            </div>
+            <div class="bio-field is-wide">
+              <dt>Permanent Address</dt>
+              <dd><span class="placeholder-chip">Kolhapur, Maharashtra, India</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Academic Record Table -->
+        <div class="block">
+          <div class="block-head">
+            <h2 class="block-title">Academic Qualifications</h2>
+            <span class="block-meta">03 records</span>
+          </div>
+
+          <div class="table-box">
+            <table class="acad-table">
+              <thead>
+                <tr>
+                  <th scope="col">Qualification</th>
+                  <th scope="col">Institution</th>
+                  <th scope="col">Year</th>
+                  <th scope="col" class="num">Score</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>B.E. in Computer Science</td>
+                  <td>Bangalore Institute of Technology, Bangalore, India</td>
+                  <td>Expected May 2028</td>
+                  <td class="num">9.07 CGPA</td>
+                </tr>
+                <tr>
+                  <td>Higher Secondary Education</td>
+                  <td>Private High School, Kolhapur, Maharashtra, India</td>
+                  <td>May 2024</td>
+                  <td class="num">85%</td>
+                </tr>
+                <tr>
+                  <td>Secondary Education, Class X</td>
+                  <td>Vasantrao Chougule English Medium School, Maharashtra, India</td>
+                  <td>March 2022</td>
+                  <td class="num">93.80%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Declaration -->
+        <div class="block">
+          <div class="block-head">
+            <h2 class="block-title">Declaration</h2>
+          </div>
+
+          <div class="declaration-panel">
+            <p class="declaration-copy">
+              I hereby declare that the information furnished above is true and accurate to the
+              best of my knowledge and belief.
+            </p>
+            <div class="declaration-sign">
+              <div class="declaration-meta">
+                <span>Place: Bengaluru, India</span>
+                <span>Date: <span class="placeholder-chip">[Date]</span></span>
+              </div>
+              <div class="sign-right">
+                <p class="sign-name">Sandesh Pawar</p>
+                <p class="sign-sub">Signature</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

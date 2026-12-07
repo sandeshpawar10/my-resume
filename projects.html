@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandesh Pawar — Projects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Sidebar">
+      <div>
+        <div class="identity">
+          <span class="monogram" aria-hidden="true">SP</span>
+          <div>
+            <p class="identity-name">Sandesh Pawar</p>
+            <p class="identity-role">B.E. Computer Science · BIT Bangalore</p>
+          </div>
+        </div>
+
+        <nav class="rail-nav" aria-label="Primary navigation">
+          <span class="rail-label">Directory</span>
+          <a href="index.html" class="rail-link"><span>Resume</span><span class="rail-index">01</span></a>
+          <a href="projects.html" class="rail-link is-active"><span>Projects</span><span class="rail-index">02</span></a>
+          <a href="biodata.html" class="rail-link"><span>Bio-data</span><span class="rail-index">03</span></a>
+        </nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-contacts">
+          <button type="button" class="contact-row copy-btn" data-copy="sandeshpawar2232@gmail.com">
+            <span>sandeshpawar2232@gmail.com</span>
+            <span class="contact-hint">copy</span>
+          </button>
+          <button type="button" class="contact-row copy-btn" data-copy="9850322232">
+            <span>9850322232</span>
+            <span class="contact-hint">copy</span>
+          </button>
+          <a href="https://github.com/sandeshpawar10" target="_blank" rel="noopener noreferrer" class="contact-row">
+            <span>github.com/sandeshpawar10</span>
+            <span class="contact-hint">&#8599;</span>
+          </a>
+          <a href="https://www.linkedin.com/in/sandesh-pawar-85669832b/" target="_blank" rel="noopener noreferrer" class="contact-row">
+            <span>LinkedIn Profile</span>
+            <span class="contact-hint">&#8599;</span>
+          </a>
+        </div>
+
+        <div class="sidebar-tools">
+          <button type="button" class="tool-btn" id="themeBtn" aria-label="Toggle color theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span id="themeLabel">Dark</span>
+          </button>
+          <button type="button" class="tool-btn" id="printBtn" aria-label="Print current page">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            <span>Print</span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <section id="view-projects" class="view-panel is-active" aria-labelledby="projects-title">
+        <p class="page-kicker">02 / PROJECTS</p>
+        <h1 class="page-heading" id="projects-title">Selected Projects</h1>
+        <p class="page-intro">
+          Full-stack web systems and AI-assisted applications built and deployed across
+          Vercel, Render, and AWS Elastic Beanstalk.
+        </p>
+
+        <div class="tab-strip" role="group" aria-label="Filter projects by category">
+          <button type="button" class="tab-btn is-active" data-pfilter="all">All (3)</button>
+          <button type="button" class="tab-btn" data-pfilter="fullstack">Full-Stack</button>
+          <button type="button" class="tab-btn" data-pfilter="ai">AI &amp; Document Tech</button>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card" data-tags="fullstack ai">
+            <div class="project-top">
+              <div>
+                <p class="project-id">PROJECT 01 · 2026</p>
+                <h2 class="project-name">BeHonest — AI-Based Lost &amp; Found System</h2>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/sandeshpawar10/beHonest" target="_blank" rel="noopener noreferrer" class="action-link">GitHub &#8599;</a>
+                <a href="https://behonest-xi.vercel.app/login" target="_blank" rel="noopener noreferrer" class="action-link is-primary">Live &#8599;</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <ul class="project-points">
+                <li>Developed a full-stack application for reporting, matching, and recovering lost items on campus.</li>
+                <li>Implemented AI-driven ownership verification, image moderation, and a fair reward recommendation system.</li>
+                <li>Built secure payment escrow, anonymous user interaction, and fraud detection mechanisms by AI.</li>
+                <li>Implemented JWT-based authentication with bcrypt password hashing, role-based authorization for users, claimants, and admins, and server-side input validation (Joi/Zod) to secure all API endpoints.</li>
+                <li>Designed REST APIs for users, items, claims, and transactions; deployed on Vercel (frontend) and Render (backend).</li>
+              </ul>
+            </div>
+            <div class="project-foot">
+              <div class="tag-list">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">JWT / bcrypt</span>
+                <span class="tag">Joi / Zod</span>
+                <span class="tag">Vercel + Render</span>
+              </div>
+              <button type="button" class="accordion-btn" aria-expanded="true">Collapse</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="fullstack">
+            <div class="project-top">
+              <div>
+                <p class="project-id">PROJECT 02 · 2026</p>
+                <h2 class="project-name">AquaWatch — Waterlogging Intelligence Platform (Group Project)</h2>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/shubham1-max/AquaWatch" target="_blank" rel="noopener noreferrer" class="action-link">GitHub &#8599;</a>
+                <a href="http://aquawatch-env-1.eba-xcgj8knp.eu-north-1.elasticbeanstalk.com/" target="_blank" rel="noopener noreferrer" class="action-link is-primary">Live &#8599;</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <ul class="project-points">
+                <li>Built with a team a full-stack platform (React, Node.js, Express, MongoDB) to report waterlogging in Bengaluru.</li>
+                <li>Implemented Leaflet map-based reporting and hotspot clustering with an explainable priority-scoring algorithm.</li>
+                <li>Integrated the Open-Meteo weather API with caching and a rainwater runoff calculator.</li>
+                <li>Designed REST APIs for incidents, hotspots, and analytics.</li>
+              </ul>
+            </div>
+            <div class="project-foot">
+              <div class="tag-list">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Express</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">Leaflet</span>
+                <span class="tag">Open-Meteo API</span>
+              </div>
+              <button type="button" class="accordion-btn" aria-expanded="true">Collapse</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-tags="fullstack ai">
+            <div class="project-top">
+              <div>
+                <p class="project-id">PROJECT 03 · 2026</p>
+                <h2 class="project-name">Typed Document Converter (Handwritten &rarr; Digital)</h2>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/sandeshpawar10/HandWritten-PDF-to-Typed-PDF" target="_blank" rel="noopener noreferrer" class="action-link">GitHub &#8599;</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <ul class="project-points">
+                <li>Built a system to convert handwritten PDFs into editable, typed, and searchable documents.</li>
+                <li>Enabled export in multiple formats, including PDF, DOCX, and TXT.</li>
+                <li>Focused on improving accessibility and overall usability.</li>
+                <li>Deployed the application to production with the frontend hosted on Vercel and the backend/API on Render, gaining hands-on experience with cloud platform deployment.</li>
+              </ul>
+            </div>
+            <div class="project-foot">
+              <div class="tag-list">
+                <span class="tag">PDF / DOCX / TXT Export</span>
+                <span class="tag">Vercel</span>
+                <span class="tag">Render</span>
+              </div>
+              <button type="button" class="accordion-btn" aria-expanded="true">Collapse</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
